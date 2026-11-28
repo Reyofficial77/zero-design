@@ -1,5 +1,7 @@
 # Zero Design
 
+<img src="zero/zero.png"></img>
+
 **Zero Design** adalah skill untuk AI agent yang membantu merancang sistem desain antarmuka (UI/UX) dan menghasilkan dokumen `DESIGN.md` yang terstruktur, autentik, dan hemat token—baik secara langsung oleh AI maupun terintegrasi dengan **Figma MCP**.
 
 ## Fitur Utama
